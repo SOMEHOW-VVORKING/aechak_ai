@@ -1,6 +1,9 @@
 # aechak-ai
 
-애착 AI 서버. 백엔드(`aechak_be`)와 **카프카로만** 붙고 DB에 접속하지 않는다.
+애착 AI 서버. 백엔드(`aechak_be`)와는 **카프카로** 붙고 DB에 접속하지 않는다. 상품 등록 초안만 셀러 API가 HTTP로 직접 부른다(아래 "셀러 폼 초안").
+
+> 애착은 반려동물 용품 오픈마켓과 반려동물 SNS를 함께 하는 서비스다(AI·SW마에스트로 17기, 2026년 4월~11월, 3인 팀).
+> 서비스 구성도는 [aechak_be](https://github.com/SOMEHOW-VVORKING/aechak_be), 화면은 [aechak_fe](https://github.com/SOMEHOW-VVORKING/aechak_fe) README에 있다.
 
 ```
 aechak.inspection.events  →  이 서버  →  aechak.verdict.events     콘텐츠 검수
